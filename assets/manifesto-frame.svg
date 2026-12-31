@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="The Thesis — From Models to Metal: Intelligence, Infrastructure, and Silicon">
+  <defs>
+    
+    <linearGradient id="obsidianBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070D"/>
+      <stop offset="48%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#04050A"/>
+    </linearGradient>
+
+    <linearGradient id="glassPane" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.062"/>
+      <stop offset="35%" stop-color="#C8DCF8" stop-opacity="0.028"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+    </linearGradient>
+
+    <linearGradient id="glassPaneStrong" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.105"/>
+      <stop offset="30%" stop-color="#BAE6FD" stop-opacity="0.042"/>
+      <stop offset="70%" stop-color="#94A3B8" stop-opacity="0.018"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.045"/>
+    </linearGradient>
+
+    <linearGradient id="specularBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="28%" stop-color="#BAE6FD" stop-opacity="0.14"/>
+      <stop offset="62%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="specularBorderSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#CBD5E1" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="chromeText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#DCE4F0"/>
+      <stop offset="100%" stop-color="#97A6BC"/>
+    </linearGradient>
+
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="holoFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.0"/>
+      <stop offset="22%" stop-color="#7DD3FC" stop-opacity="0.20"/>
+      <stop offset="40%" stop-color="#E0E7FF" stop-opacity="0.24"/>
+      <stop offset="56%" stop-color="#A7F3D0" stop-opacity="0.17"/>
+      <stop offset="74%" stop-color="#FDE68A" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <linearGradient id="holoRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.9"/>
+      <stop offset="38%" stop-color="#7DD3FC" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#C4B5FD" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <pattern id="microGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    </pattern>
+
+    <pattern id="dotMatrix" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#CBD5E1" fill-opacity="0.055"/>
+    </pattern>
+
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="glowOrb" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+
+    <filter id="glowTiny" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+    <clipPath id="mfClip">
+      <rect x="0.5" y="0.5" width="1199" height="285" rx="22"/>
+    </clipPath>
+    <radialGradient id="mfAmbLeft" cx="14%" cy="58%" r="46%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mfAmbRight" cx="80%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="layer03" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="layer02" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="layer01" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="busPulse" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#E2E8F0" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#mfClip)">
+    <rect width="1200" height="286" fill="url(#obsidianBg)"/>
+    <rect width="1200" height="286" fill="url(#mfAmbLeft)"/>
+    <rect width="1200" height="286" fill="url(#mfAmbRight)"/>
+    <rect width="1200" height="286" fill="url(#microGrid)"/>
+
+    <!-- Window chrome header -->
+    <rect x="0" y="0" width="1200" height="46" fill="#FFFFFF" fill-opacity="0.022"/>
+    <line x1="0" y1="46" x2="1200" y2="46" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <circle cx="28" cy="23" r="3.4" fill="#FFFFFF" fill-opacity="0.22"/>
+    <circle cx="43" cy="23" r="3.4" fill="#FFFFFF" fill-opacity="0.13"/>
+    <circle cx="58" cy="23" r="3.4" fill="#FFFFFF" fill-opacity="0.08"/>
+    <text x="80" y="27" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.7" fill="#CBD5E1">FIG. 01  —  THE THESIS</text>
+    <text x="1166" y="27" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="9.5" letter-spacing="1.5" fill="#64748B">ALETHEIA  ·  FULL-STACK TO SILICON</text>
+
+    <!-- Delicate animated horizontal scan gleam -->
+    <rect x="-260" y="47" width="260" height="239" fill="url(#scanLine)" opacity="0.14">
+      <animate attributeName="x" values="-280;1420;1420" keyTimes="0;0.48;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- LEFT: Editorial Thesis -->
+    <g transform="translate(64, 78)">
+      <text x="0" y="10" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="9.8" letter-spacing="2.0" fill="#7DD3FC">COMPUTE SOVEREIGNTY</text>
+      <text x="-1" y="58" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="-1.6" fill="url(#chromeText)">From models to metal.</text>
+
+      <text x="1" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9BA7BA">
+        Most engineers stop at the API. I am building down the entire stack —
+      </text>
+      <text x="1" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" fill="#9BA7BA">
+        shipping applied AI software today, architecting custom silicon tomorrow.
+      </text>
+
+      <!-- Minimal glass discipline pills -->
+      <line x1="0" y1="138" x2="544" y2="138" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="0" y="164" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="10.0" letter-spacing="1.5" fill="#CBD5E1">
+        AI / ML  <tspan fill="#475569">·</tspan>  DATA SCIENCE  <tspan fill="#475569">·</tspan>  MLOPS  <tspan fill="#475569">·</tspan>  MERN  <tspan fill="#475569">·</tspan>  PYTHON  <tspan fill="#475569">·</tspan>  SILICON
+      </text>
+      <text x="0" y="182" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="8.6" letter-spacing="1.3" fill="#546277">
+        BUILD  ·  INNOVATE  ·  AUTOMATE
+      </text>
+    </g>
+
+    <!-- Subtle vertical divider -->
+    <line x1="652" y1="70" x2="652" y2="260" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- RIGHT: Layered Liquid-Glass Stack Blueprint (Intelligence → Infra → Silicon) -->
+    <g transform="translate(692, 68)">
+      <!-- Vertical signal bus connecting all 3 layers -->
+      <line x1="418" y1="28" x2="418" y2="176" stroke="url(#busPulse)" stroke-width="1.4" stroke-dasharray="3 4"/>
+      <circle cx="418" cy="28" r="3" fill="#34D399" filter="url(#glowTiny)">
+        <animate attributeName="cy" values="28;176;28" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#34D399;#E2E8F0;#7DD3FC;#E2E8F0;#34D399" dur="4.8s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- LAYER 03: INTELLIGENCE -->
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="444" height="54" rx="14" fill="url(#layer03)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1"/>
+        <rect x="14" y="14" width="26" height="26" rx="7" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+        <circle cx="27" cy="27" r="4.5" fill="none" stroke="#6EE7B7" stroke-width="1.2"/>
+        <circle cx="27" cy="27" r="1.6" fill="#A7F3D0"/>
+        <text x="52" y="23" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="9.0" letter-spacing="1.4" fill="#6EE7B7">LAYER 03  ·  INTELLIGENCE</text>
+        <text x="52" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">Applied AI, ML Models &amp; Agents  <tspan fill="#6E7C91">· Sesus Labs</tspan></text>
+      </g>
+
+      <!-- LAYER 02: INFRASTRUCTURE -->
+      <g transform="translate(0, 72)">
+        <rect x="0" y="0" width="444" height="54" rx="14" fill="url(#layer02)" stroke="#E2E8F0" stroke-opacity="0.22" stroke-width="1"/>
+        <rect x="14" y="14" width="26" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.06" stroke="#CBD5E1" stroke-opacity="0.34" stroke-width="0.8"/>
+        <line x1="21" y1="22" x2="33" y2="22" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="21" y1="27" x2="33" y2="27" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round"/>
+        <line x1="21" y1="32" x2="29" y2="32" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round"/>
+        <text x="52" y="23" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="9.0" letter-spacing="1.4" fill="#CBD5E1">LAYER 02  ·  INFRASTRUCTURE</text>
+        <text x="52" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">MLOps, Pipelines &amp; Full-Stack  <tspan fill="#6E7C91">· Python · MERN · Docker</tspan></text>
+      </g>
+
+      <!-- LAYER 01: SILICON (ALETHEIA) -->
+      <g transform="translate(0, 144)">
+        <rect x="0" y="0" width="444" height="54" rx="14" fill="url(#layer01)" stroke="#7DD3FC" stroke-opacity="0.38" stroke-width="1.1"/>
+        <rect x="14" y="14" width="26" height="26" rx="7" fill="#38BDF8" fill-opacity="0.14" stroke="#7DD3FC" stroke-opacity="0.52" stroke-width="0.9"/>
+        <!-- Mini silicon die icon -->
+        <rect x="21" y="21" width="12" height="12" rx="2" fill="none" stroke="#BAE6FD" stroke-width="1.1"/>
+        <rect x="24.5" y="24.5" width="5" height="5" rx="0.8" fill="#7DD3FC">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+        </rect>
+        <text x="52" y="23" font-family="'SF Mono', 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, Menlo, monospace" font-size="9.0" letter-spacing="1.4" fill="#7DD3FC">LAYER 01  ·  SILICON (HORIZON)</text>
+        <text x="52" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#E2E8F0">AI Chips, GPUs &amp; Compute  <tspan fill="#6E7C91">· Aletheia R&amp;D</tspan></text>
+        <!-- Subtle substrate chip pins under Layer 01 -->
+        <g transform="translate(92, 54)"><line x1="16" y1="0" x2="16" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="44" y1="0" x2="44" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="72" y1="0" x2="72" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="100" y1="0" x2="100" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="128" y1="0" x2="128" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="156" y1="0" x2="156" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="184" y1="0" x2="184" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="212" y1="0" x2="212" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/><line x1="240" y1="0" x2="240" y2="7" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="1"/></g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="285" rx="22" fill="none" stroke="url(#specularBorder)" stroke-width="1"/>
+</svg>
